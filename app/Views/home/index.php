@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="reveal">
       <span class="eyebrow">Qui sommes-nous</span>
       <h2>Une expertise complète, du nettoyage courant aux situations extrêmes</h2>
-      <p style="margin-top:18px; font-size:1.05rem;">Extrême Nettoyage 19 accompagne particuliers, syndics et entreprises d'Agadir avec deux pôles d'intervention complémentaires : un service de nettoyage classique fiable au quotidien, et une équipe spécialisée dans les nettoyages extrêmes — insalubrité, syndrome de Diogène, sinistres et décès — traités avec méthode, matériel adapté et respect absolu des personnes concernées.</p>
+      <p style="margin-top:18px; font-size:1.05rem;">Extrême Nettoyage 19 accompagne particuliers, syndics et entreprises de Terrasson-Lavilledieu, Dordogne, France, avec deux pôles d'intervention complémentaires : un service de nettoyage classique fiable au quotidien, et une équipe spécialisée dans les nettoyages extrêmes  insalubrité, syndrome de Diogène, sinistres et décès  traités avec méthode, matériel adapté et respect absolu des personnes concernées.</p>
       <div class="hero-actions" style="margin-top:28px;">
         <a href="/a-propos" class="btn btn-navy">Découvrir l'entreprise</a>
       </div>
