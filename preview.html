@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aperçu — Curseur Avant / Après | Extrême Nettoyage 19</title>
+<link rel="stylesheet" href="public/assets/css/main.css">
+<link rel="stylesheet" href="public/assets/css/pages.css">
+<style>
+  body { background: var(--white); padding: 40px 0 80px; }
+  h1 { color: var(--navy); font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 6px; }
+  .intro { color: var(--mist); margin-bottom: 32px; max-width: 620px; }
+  .gallery-info h3 { font-family: var(--font-display); }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Aperçu du composant — Curseur de comparaison</h1>
+  <p class="intro">Glissez le curseur avec la souris, le doigt, le clavier (une fois le curseur au focus), ou cliquez directement sur la photo pour déplacer la ligne.</p>
+
+  <div class="gallery-grid">
+
+    <div class="card gallery-card reveal is-visible">
+      <div class="compare-slider">
+        <div class="compare-media" data-compare>
+          <span class="compare-label">Avant / Après</span>
+          <img src="public/assets/images/couch-after.jpeg" alt="Après — Nettoyage canapé" class="compare-img compare-img--after">
+          <div class="compare-img--before-wrap">
+            <img src="public/assets/images/couch-before.jpeg" alt="Avant — Nettoyage canapé" class="compare-img compare-img--before">
+          </div>
+          <div class="compare-tags"><span>Avant</span><span>Après</span></div>
+          <div class="compare-divider"></div>
+          <div class="compare-handle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>
+          </div>
+          <input type="range" class="compare-range" min="0" max="100" value="50" step="0.1" aria-label="Curseur de comparaison avant / après — Nettoyage canapé">
+        </div>
+      </div>
+      <div class="gallery-info">
+        <span class="cat">Nettoyage classique</span>
+        <h3>Canapé en tissu</h3>
+        <p>Détachage complet et raviveur de couleur.</p>
+      </div>
+    </div>
+
+    <div class="card gallery-card reveal is-visible">
+      <div class="compare-slider">
+        <div class="compare-media" data-compare>
+          <span class="compare-label">Avant / Après</span>
+          <img src="public/assets/images/leavingroom-after.jpeg" alt="Après — Salon" class="compare-img compare-img--after">
+          <div class="compare-img--before-wrap">
+            <img src="public/assets/images/leavingroom-before.jpeg" alt="Avant — Salon" class="compare-img compare-img--before">
+          </div>
+          <div class="compare-tags"><span>Avant</span><span>Après</span></div>
+          <div class="compare-divider"></div>
+          <div class="compare-handle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>
+          </div>
+          <input type="range" class="compare-range" min="0" max="100" value="50" step="0.1" aria-label="Curseur de comparaison avant / après — Salon">
+        </div>
+      </div>
+      <div class="gallery-info">
+        <span class="cat">Nettoyage extrême</span>
+        <h3>Salon complet</h3>
+        <p>Remise en état après intervention extrême.</p>
+      </div>
+    </div>
+
+    <div class="card gallery-card reveal is-visible">
+      <div class="compare-slider">
+        <div class="compare-media" data-compare>
+          <span class="compare-label">Avant / Après</span>
+          <img src="public/assets/images/room-after.jpeg" alt="Après — Chambre" class="compare-img compare-img--after">
+          <div class="compare-img--before-wrap">
+            <img src="public/assets/images/room-before.jpeg" alt="Avant — Chambre" class="compare-img compare-img--before">
+          </div>
+          <div class="compare-tags"><span>Avant</span><span>Après</span></div>
+          <div class="compare-divider"></div>
+          <div class="compare-handle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>
+          </div>
+          <input type="range" class="compare-range" min="0" max="100" value="50" step="0.1" aria-label="Curseur de comparaison avant / après — Chambre">
+        </div>
+      </div>
+      <div class="gallery-info">
+        <span class="cat">Nettoyage extrême</span>
+        <h3>Chambre encombrée</h3>
+        <p>Désencombrement, nettoyage et désinfection complète.</p>
+      </div>
+    </div>
+
+    <div class="card gallery-card reveal is-visible">
+      <div class="compare-slider">
+        <div class="compare-media" data-compare>
+          <span class="compare-label">Avant / Après</span>
+          <img src="public/assets/images/tap-after.jpeg" alt="Après — Robinetterie" class="compare-img compare-img--after">
+          <div class="compare-img--before-wrap">
+            <img src="public/assets/images/tap-before.jpeg" alt="Avant — Robinetterie" class="compare-img compare-img--before">
+          </div>
+          <div class="compare-tags"><span>Avant</span><span>Après</span></div>
+          <div class="compare-divider"></div>
+          <div class="compare-handle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>
+          </div>
+          <input type="range" class="compare-range" min="0" max="100" value="50" step="0.1" aria-label="Curseur de comparaison avant / après — Robinetterie">
+        </div>
+      </div>
+      <div class="gallery-info">
+        <span class="cat">Nettoyage classique</span>
+        <h3>Robinetterie & sanitaires</h3>
+        <p>Détartrage et désinfection en profondeur.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="public/assets/js/main.js"></script>
+</body>
+</html>
