@@ -10,7 +10,13 @@ $instagram = $settings['instagram_url'] ?? 'https://www.instagram.com/extreme_ne
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="/assets/images/logo1.png" alt="Extrême Nettoyage 19">
+        <div class="footer-logo-glass">
+    <img
+        src="/assets/images/logo1.png"
+        alt="Extrême Nettoyage 19"
+        loading="lazy"
+    >
+</div>
         <p>Nettoyage classique et extrême, discrétion et qualité garanties à Terrasson-Lavilledieu et environs.</p>
       </div>
       <div>

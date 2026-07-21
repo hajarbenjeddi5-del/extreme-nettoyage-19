@@ -253,3 +253,83 @@ p { color: var(--mist); }
   background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
   transform: translateY(-2px);
 }
+/* Add to public/assets/css/main.css */
+
+.footer-logo-glass {
+    position: relative;
+    display: grid;
+    width: 92px;
+    height: 92px;
+    margin-bottom: 18px;
+    place-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.16),
+            rgba(255, 255, 255, 0.05)
+        );
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.footer-logo-glass::before {
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    width: 45px;
+    height: 24px;
+    content: "";
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    filter: blur(5px);
+    transform: rotate(-25deg);
+    pointer-events: none;
+}
+
+.footer-logo-glass img {
+    position: relative;
+    z-index: 1;
+    width: 68px;
+    height: 68px;
+    margin: 0;
+    object-fit: contain;
+}
+
+.footer-logo-glass:hover {
+    box-shadow:
+        0 16px 36px rgba(0, 0, 0, 0.23),
+        0 0 22px rgba(76, 175, 80, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 540px) {
+    .footer-logo-glass {
+        width: 84px;
+        height: 84px;
+    }
+
+    .footer-logo-glass img {
+        width: 62px;
+        height: 62px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-logo-glass {
+        transition: none;
+    }
+
+    .footer-logo-glass:hover {
+        transform: none;
+    }
+}

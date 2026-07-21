@@ -12,10 +12,11 @@ $phone = $settings['phone'] ?? '+33 7 68 96 15 46';
 
     <nav class="nav-links" id="navLinks">
       <a href="/" class="<?= $currentUri === '' ? 'active' : '' ?>">Accueil</a>
-      <a href="/a-propos" class="<?= $currentUri === 'a-propos' ? 'active' : '' ?>">À propos</a>
+      
       <a href="/services" class="<?= str_starts_with($currentUri, 'services') ? 'active' : '' ?>">Services</a>
       <a href="/galerie" class="<?= $currentUri === 'galerie' ? 'active' : '' ?>">Galerie</a>
       <a href="/temoignages" class="<?= $currentUri === 'temoignages' ? 'active' : '' ?>">Témoignages</a>
+      <a href="/a-propos" class="<?= $currentUri === 'a-propos' ? 'active' : '' ?>">À propos</a>
       <a href="/contact" class="<?= $currentUri === 'contact' ? 'active' : '' ?>">Contact</a>
     </nav>
 
