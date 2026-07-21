@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jul 20, 2026 at 03:29 PM
+-- Generation Time: Jul 21, 2026 at 11:45 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -171,14 +171,14 @@ CREATE TABLE `services` (
 --
 
 INSERT INTO `services` (`id`, `category_id`, `title`, `slug`, `short_description`, `full_description`, `advantages`, `banner_image`, `meta_title`, `meta_description`, `display_order`, `is_featured`, `is_active`, `created_at`, `updated_at`) VALUES
-(61, 1, 'Nettoyage Maison', 'nettoyage-maison', 'Un intérieur impeccable du sol au plafond.', NULL, NULL, '/assets/images/nettoyage-maison.jpeg', NULL, NULL, 1, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:32:27'),
-(62, 1, 'Nettoyage Appartement', 'nettoyage-appartement', 'Adapté aux espaces citadins, du studio au grand appartement.', NULL, NULL, '/assets/images/nettoyage-appartement.jpeg', NULL, NULL, 2, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
+(61, 1, 'Nettoyage Maison', 'nettoyage-maison', 'Un intérieur impeccable du sol au plafond.', NULL, NULL, '/assets/images/nettoyage-maison.png', NULL, NULL, 1, 0, 1, '2026-07-18 14:11:55', '2026-07-21 09:29:45'),
+(62, 1, 'Nettoyage Appartement', 'nettoyage-appartement', 'Adapté aux espaces citadins, du studio au grand appartement.', NULL, NULL, '/assets/images/nettoyage-appartement.png', NULL, NULL, 2, 0, 1, '2026-07-18 14:11:55', '2026-07-20 23:03:54'),
 (63, 1, 'Nettoyage Bureaux', 'nettoyage-bureaux', 'Un environnement de travail sain et professionnel.', NULL, NULL, '/assets/images/Nettoyage Bureaux.png', NULL, NULL, 3, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:14:34'),
-(64, 1, 'Nettoyage Locaux Commerciaux', 'nettoyage-locaux-commerciaux', 'Commerces, boutiques et espaces de vente.', NULL, NULL, '/assets/images/nettoyage-locaux-commerciaux.jpeg', NULL, NULL, 4, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
-(65, 1, 'Nettoyage Fin de Chantier', 'nettoyage-fin-de-chantier', 'Un espace livré prêt à vivre après travaux.', NULL, NULL, '/assets/images/nettoyage-fin-de-chantier.jpeg', NULL, NULL, 5, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
-(66, 1, 'Nettoyage Vitres', 'nettoyage-vitres', 'Vitres et baies vitrées sans traces, en toute sécurité.', NULL, NULL, '/assets/images/nettoyage-vitres.jpeg', NULL, NULL, 6, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
-(67, 1, 'Nettoyage Sols', 'nettoyage-sols', 'Tous types de revêtements, entretenus et protégés.', NULL, NULL, '/assets/images/nettoyage-sols.jpeg', NULL, NULL, 7, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
-(68, 1, 'Nettoyage Sanitaires', 'nettoyage-sanitaires', 'Désinfection complète des sanitaires.', NULL, NULL, '/assets/images/nettoyage sanitaires.jpeg', NULL, NULL, 8, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:06:19'),
+(64, 1, 'Nettoyage Locaux Commerciaux', 'nettoyage-locaux-commerciaux', 'Commerces, boutiques et espaces de vente.', NULL, NULL, '/assets/images/nettoyage-locaux-commerciaux.png', NULL, NULL, 4, 0, 1, '2026-07-18 14:11:55', '2026-07-21 09:28:08'),
+(65, 1, 'Nettoyage Fin de Chantier', 'nettoyage-fin-de-chantier', 'Un espace livré prêt à vivre après travaux.', NULL, NULL, '/assets/images/nettoyage-fin-de-chantier.png', NULL, NULL, 5, 0, 1, '2026-07-18 14:11:55', '2026-07-21 09:30:01'),
+(66, 1, 'Nettoyage Vitres', 'nettoyage-vitres', 'Vitres et baies vitrées sans traces, en toute sécurité.', NULL, NULL, '/assets/images/nettoyage-vitres.png', NULL, NULL, 6, 0, 1, '2026-07-18 14:11:55', '2026-07-21 09:29:10'),
+(67, 1, 'Nettoyage Sols', 'nettoyage-sols', 'Tous types de revêtements, entretenus et protégés.', NULL, NULL, '/assets/images/nettoyage-sols.png', NULL, NULL, 7, 0, 1, '2026-07-18 14:11:55', '2026-07-20 23:07:26'),
+(68, 1, 'Nettoyage Sanitaires', 'nettoyage-sanitaires', 'Désinfection complète des sanitaires.', NULL, NULL, '/assets/images/Nettoyage Sanitaires.png', NULL, NULL, 8, 0, 1, '2026-07-18 14:11:55', '2026-07-20 22:04:43'),
 (69, 1, 'Nettoyage Après Déménagement', 'nettoyage-apres-demenagement', 'Un logement rendu propre, prêt pour les nouveaux occupants.', NULL, NULL, '/assets/images/Nettoyage Apres Demenagement.png', NULL, NULL, 9, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:18:08'),
 (70, 2, 'Syndrome de Diogène', 'syndrome-de-diogene', 'Intervention discrète, humaine et complète.', NULL, NULL, '/assets/images/Syndrome de Diogène.png', NULL, NULL, 1, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:14:34'),
 (71, 2, 'Logements Insalubres', 'logements-insalubres', 'Remise en état complète de logements dégradés.', NULL, NULL, '/assets/images/Logements Insalubres.png', NULL, NULL, 2, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:14:34'),
@@ -187,10 +187,13 @@ INSERT INTO `services` (`id`, `category_id`, `title`, `slug`, `short_description
 (74, 2, 'Désinfection', 'desinfection', 'Élimination des bactéries, virus et nuisibles.', NULL, NULL, '/assets/images/Desinfection.png', NULL, NULL, 5, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:14:34'),
 (75, 2, 'Désodorisation', 'desodorisation', 'Traitement complet et durable des mauvaises odeurs.', NULL, NULL, '/assets/images/Desodorisation.png', NULL, NULL, 6, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:14:34'),
 (76, 2, 'Nettoyage Après Sinistre', 'nettoyage-apres-sinistre', 'Remise en état après un sinistre.', NULL, NULL, '/assets/images/Nettoyage Apres Sinistre.png', NULL, NULL, 7, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:18:08'),
-(77, 2, 'Nettoyage Après Incendie', 'nettoyage-apres-incendie', 'Décontamination et nettoyage post-incendie.', NULL, NULL, '/assets/images/nettoyage-apres-incendie.jpeg', NULL, NULL, 8, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55'),
+(77, 2, 'Nettoyage Après Incendie', 'nettoyage-apres-incendie', 'Décontamination et nettoyage post-incendie.', NULL, NULL, '/assets/images/nettoyage-apres-incendie.png', NULL, NULL, 8, 0, 1, '2026-07-18 14:11:55', '2026-07-20 22:19:26'),
 (78, 2, 'Nettoyage Après Dégât des Eaux', 'nettoyage-apres-degat-des-eaux', 'Assèchement et traitement anti-moisissure.', NULL, NULL, '/assets/images/Nettoyage Apres Degat des Eaux.png', NULL, NULL, 9, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:18:08'),
 (79, 2, 'Nettoyage Après Squat', 'nettoyage-apres-squat', 'Remise à neuf complète et sécurisée.', NULL, NULL, '/assets/images/Nettoyage Apres Squat.png', NULL, NULL, 10, 0, 1, '2026-07-18 14:11:55', '2026-07-20 13:18:08'),
-(80, 2, 'Nettoyage Après Décès', 'nettoyage-apres-deces', 'Intervention discrète et respectueuse.', NULL, NULL, '/assets/images/nettoyage-apres-deces.jpeg', NULL, NULL, 11, 0, 1, '2026-07-18 14:11:55', '2026-07-18 14:11:55');
+(80, 2, 'Nettoyage Après Décès', 'nettoyage-apres-deces', 'Intervention discrète et respectueuse.', NULL, NULL, '/assets/images/nettoyage-apres-deces.png', NULL, NULL, 11, 0, 1, '2026-07-18 14:11:55', '2026-07-20 22:59:03'),
+(81, 1, 'Nettoyage Airbnb', 'nettoyage-airbnb', 'Nettoyage rapide et impeccable entre chaque réservation.', NULL, NULL, '/assets/images/nettoyage-airbnb.png', NULL, NULL, 10, 0, 1, '2026-07-20 21:54:59', '2026-07-20 22:55:50'),
+(82, 1, 'Préparation des Logements Airbnb', 'preparation-logements-airbnb', 'Remise en état complète du logement entre deux voyageurs.', NULL, NULL, '/assets/images/preparation-logements-airbnb.png', NULL, NULL, 11, 0, 1, '2026-07-20 21:54:59', '2026-07-20 22:55:50'),
+(83, 1, 'Remise en État des Locations Saisonnières', 'remise-etat-locations-saisonnieres', 'Nettoyage et remise à neuf pour locations Airbnb, Booking et autres.', NULL, NULL, '/assets/images/remise-etat-locations-saisonnieres.png', NULL, NULL, 12, 0, 1, '2026-07-20 21:54:59', '2026-07-20 22:55:50');
 
 -- --------------------------------------------------------
 
@@ -240,10 +243,10 @@ INSERT INTO `settings` (`id`, `setting_key`, `setting_value`, `created_at`, `upd
 (1, 'site_name', 'Extrême Nettoyage 19', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
 (2, 'site_slogan', 'Propreté Extrême, Résultat Maximum', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
 (3, 'phone', '+33 7 68 96 15 46', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
-(4, 'whatsapp', '212600000000', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
+(4, 'whatsapp', '33768961546', '2026-07-16 11:17:33', '2026-07-20 21:43:29'),
 (5, 'email', 'extreme.nettoyage19@gmail.com', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
-(6, 'address', 'Terrasson-Lavilledieu, Dordogne, France', '2026-07-16 11:17:33', '2026-07-17 13:46:19'),
-(7, 'opening_hours', 'Lun - Sam : 8h00 - 19h00', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
+(6, 'address', 'Terrasson-Lavilledieu, Brive-la-Gaillarde et communes environnantes (40 km)', '2026-07-16 11:17:33', '2026-07-21 09:37:39'),
+(7, 'opening_hours', 'Lun - Sam : 8h00 - 19h00 · Interventions d\'urgence : 7j/7', '2026-07-16 11:17:33', '2026-07-20 22:21:26'),
 (8, 'facebook_url', '', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
 (9, 'instagram_url', 'https://www.instagram.com/extreme_nettoyage19', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
 (10, 'google_maps_embed', '<iframe src=\"https://www.google.com/maps?q=45.12782,1.30409&output=embed\" width=\"100%\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>', '2026-07-16 11:17:33', '2026-07-17 13:27:32');
@@ -421,7 +424,7 @@ ALTER TABLE `quote_request_photos`
 -- AUTO_INCREMENT for table `services`
 --
 ALTER TABLE `services`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=81;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=84;
 
 --
 -- AUTO_INCREMENT for table `service_categories`
