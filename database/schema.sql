@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jul 21, 2026 at 12:01 PM
+-- Generation Time: Jul 21, 2026 at 01:20 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -245,7 +245,7 @@ INSERT INTO `settings` (`id`, `setting_key`, `setting_value`, `created_at`, `upd
 (3, 'phone', '+33 7 68 96 15 46', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
 (4, 'whatsapp', '33768961546', '2026-07-16 11:17:33', '2026-07-20 21:43:29'),
 (5, 'email', 'extreme.nettoyage19@gmail.com', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
-(6, 'address', 'Terrasson-Lavilledieu, Brive-la-Gaillarde et communes environnantes (40 km)', '2026-07-16 11:17:33', '2026-07-21 09:37:39'),
+(6, 'address', 'Terrasson-Lavilledieu, Dordogne, France', '2026-07-16 11:17:33', '2026-07-21 10:20:33'),
 (7, 'opening_hours', 'Lun - Sam : 8h00 - 19h00 · Interventions d\'urgence : 7j/7', '2026-07-16 11:17:33', '2026-07-20 22:21:26'),
 (8, 'facebook_url', '', '2026-07-16 11:17:33', '2026-07-16 11:17:33'),
 (9, 'instagram_url', 'https://www.instagram.com/extreme_nettoyage19', '2026-07-16 11:17:33', '2026-07-17 12:38:37'),
