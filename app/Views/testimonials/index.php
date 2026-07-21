@@ -7,7 +7,7 @@
 $extraCss = ['/assets/css/pages.css'];
 $extraJs = [];
 $heroTitle = 'Témoignages Clients';
-$heroSubtitle = "Ce que nos clients, particuliers et professionnels, disent de nos interventions à Agadir.";
+$heroSubtitle = " Ce que nos clients, particuliers et professionnels, disent de nos interventions à Terrasson-Lavilledieu.";
 $breadcrumb = [['label' => 'Témoignages']];
 
 if (!function_exists('en19_testi_query_with')) {

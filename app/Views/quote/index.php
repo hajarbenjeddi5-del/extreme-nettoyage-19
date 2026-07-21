@@ -68,7 +68,7 @@ require __DIR__ . '/../partials/page-hero.php';
         </div>
         <div class="field">
           <label for="city">Ville</label>
-          <input type="text" id="city" name="city" value="<?= htmlspecialchars($old['city'] ?? '') ?>" placeholder="Agadir, Inezgane...">
+          <input type="text" id="city" name="city" value="<?= htmlspecialchars($old['city'] ?? '') ?>" placeholder="Terrasson-Lavilledieu, Brive-la-Gaillarde...">
         </div>
       </div>
 

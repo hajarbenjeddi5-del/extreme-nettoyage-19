@@ -10,7 +10,7 @@ $hours = $settings['opening_hours'] ?? 'Lun - Sam : 8h00 - 19h00';
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="/assets/images/logo1.png" alt="Extrême Nettoyage 19">
-        <p>Nettoyage classique et nettoyage extrême pour particuliers et professionnels à Agadir et ses environs. Intervention rapide, discrète et sans compromis sur la qualité.</p>
+        <p>Nettoyage classique et nettoyage extrême pour particuliers et professionnels à Terrasson-Lavilledieu et ses environs. Intervention rapide, discrète et sans compromis sur la qualité.</p>
       </div>
       <div>
         <h4>Navigation</h4>
@@ -39,6 +39,10 @@ $hours = $settings['opening_hours'] ?? 'Lun - Sam : 8h00 - 19h00';
           <li><?= htmlspecialchars($hours) ?></li>
         </ul>
       </div>
+    </div>
+    <div class="footer-zone">
+      <h4>Zone d'intervention</h4>
+      <p>Nous intervenons à Terrasson-Lavilledieu, Brive-la-Gaillarde et dans toutes les communes environnantes (rayon de 40 km). Déplacement rapide et devis gratuit.</p>
     </div>
     <div class="footer-bottom">
       <span>&copy; <?= date('Y') ?> Extrême Nettoyage 19. Tous droits réservés.</span>

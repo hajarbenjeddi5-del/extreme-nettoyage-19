@@ -234,3 +234,6 @@ p { color: var(--mist); }
 .cta-band p { color: var(--mist); margin-top: 10px; }
 .cta-band .btn-primary { background: var(--green); color: var(--white); box-shadow: none; }
 .cta-band .btn-primary:hover { background: var(--green-dark); }
+.footer-zone { padding-top: 28px; padding-bottom: 8px; }
+.footer-zone h4 { color: var(--white); font-size: 1rem; margin-bottom: 10px; }
+.footer-zone p { max-width: 640px; font-size: 0.9rem; margin: 0; }
