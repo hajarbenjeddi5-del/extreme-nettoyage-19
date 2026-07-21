@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# Redirect www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.extreme-nettoyage19\.nfy\.fyi$ [NC]
+RewriteRule ^(.*)$ https://extreme-nettoyage19.nfy.fyi/$1 [R=301,L]
+
 # Bloque l'accès direct aux fichiers sensibles
 <FilesMatch "\.(env|sql|log)$">
     Require all denied
