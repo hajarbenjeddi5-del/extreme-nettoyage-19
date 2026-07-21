@@ -1,7 +1,7 @@
 <?php
 /** @var array $settings */
-$whatsapp = $settings['whatsapp'] ?? '212600000000';
-$phone = $settings['phone'] ?? '+212600000000';
+$whatsapp = $settings['whatsapp'] ?? '33768961546';
+$phone    = $settings['phone']    ?? '+33768961546';
 ?>
 <div class="floating-actions">
   <a class="fab fab-call" href="tel:<?= htmlspecialchars(preg_replace('/\s+/', '', $phone)) ?>" aria-label="Appeler maintenant">

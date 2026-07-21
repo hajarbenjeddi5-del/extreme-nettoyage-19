@@ -5,9 +5,9 @@
 /** @var array $old */
 $extraCss = ['/assets/css/pages.css'];
 $extraJs = [];
-$phone = $settings['phone'] ?? '+212 6 00 00 00 00';
-$whatsapp = $settings['whatsapp'] ?? '212600000000';
-$email = $settings['email'] ?? 'contact@extreme-nettoyage19.ma';
+$whatsapp = $settings['whatsapp'] ?? '33768961546';
+$phone    = $settings['phone']    ?? '+33768961546';
+$email = $settings['email'] ?? 'extreme.nettoyage19@gmail.com';
 $address = $settings['address'] ?? 'Terrasson-Lavilledieu, Dordogne, France';
 $hours = $settings['opening_hours'] ?? 'Lun - Sam : 8h00 - 19h00';
 $mapsEmbed = $settings['google_maps_embed'] ?? '';

@@ -4,7 +4,7 @@
 $extraCss = ['/assets/css/pages.css'];
 $extraJs = [];
 $heroTitle = 'À propos d\'Extrême Nettoyage 19';
-$heroSubtitle = "Une équipe agadirie spécialisée dans le nettoyage classique et le nettoyage extrême, engagée pour un résultat impeccable et un accompagnement humain.";
+$heroSubtitle = "Une équipe spécialisée dans le nettoyage classique et le nettoyage extrême, engagée pour un résultat impeccable et un accompagnement humain.";
 $breadcrumb = [['label' => 'À propos']];
 require __DIR__ . '/../partials/page-hero.php';
 ?>
@@ -18,7 +18,7 @@ require __DIR__ . '/../partials/page-hero.php';
     <div class="reveal">
       <span class="eyebrow">Notre histoire</span>
       <h2>Née d'une exigence : ne jamais transiger sur le résultat</h2>
-      <p style="margin-top:18px; font-size:1.05rem;">Extrême Nettoyage 19 est née à Terrasson-Lavilledieu, en Dordogne, avec une conviction simple : le nettoyage professionnel ne se limite pas à l'entretien courant. Certaines situations — insalubrité, syndrome de Diogène, sinistres, décès — demandent une expertise, un matériel et surtout une posture humaine que peu d'entreprises proposent.</p>
+      <p style="margin-top:18px; font-size:1.05rem;">Extrême Nettoyage 19 est née à Terrasson-Lavilledieu, en Dordogne, avec une conviction simple : le nettoyage professionnel ne se limite pas à l'entretien courant. Certaines situations insalubrité, syndrome de Diogène, sinistres, décès demandent une expertise, un matériel et surtout une posture humaine que peu d'entreprises proposent.</p>
       <p style="margin-top:14px; font-size:1.05rem;">Nous avons donc bâti deux pôles complémentaires : un service de nettoyage classique fiable au quotidien pour particuliers et professionnels, et une équipe dédiée aux interventions extrêmes, formée à traiter chaque situation avec méthode, discrétion et respect.</p>
       <div class="hero-actions" style="margin-top:28px;">
         <a href="/devis" class="btn btn-primary">Demander un devis gratuit</a>

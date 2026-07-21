@@ -6,7 +6,7 @@
 /** @var array $old */
 $extraCss = ['/assets/css/pages.css'];
 $extraJs = [];
-$phone = $settings['phone'] ?? '+212 6 00 00 00 00';
+$phone    = $settings['phone']    ?? '+33 7 68 96 15 46';
 
 $heroTitle = 'Demander un Devis Gratuit';
 $heroSubtitle = "Décrivez votre besoin en quelques minutes, nous vous répondons avec un devis clair et détaillé sous 24h ouvrées.";

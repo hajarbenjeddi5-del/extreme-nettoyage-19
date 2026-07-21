@@ -18,7 +18,7 @@ class TestimonialController extends Controller
 
         $this->render('testimonials/index', [
             'pageTitle'   => 'Témoignages Clients — Extrême Nettoyage 19',
-            'metaDesc'    => 'Découvrez les avis de nos clients particuliers et professionnels sur nos prestations de nettoyage classique et extrême à Agadir.',
+            'metaDesc'    => 'Découvrez les avis de nos clients particuliers et professionnels sur nos prestations de nettoyage classique et extrême à Terrasson-Lavilledieu.',
             'testimonials'=> $result['data'],
             'currentPage' => $result['page'],
             'totalPages'  => $result['total_pages'],

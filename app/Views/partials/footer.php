@@ -4,13 +4,14 @@ $phone = $settings['phone'] ?? '+33 7 68 96 15 46';
 $email = $settings['email'] ?? 'extreme.nettoyage19@gmail.com';
 $address = $settings['address'] ?? 'Terrasson-Lavilledieu, Dordogne, France';
 $hours = $settings['opening_hours'] ?? 'Lun - Sam : 8h00 - 19h00';
+$instagram = $settings['instagram_url'] ?? 'https://www.instagram.com/extreme_nettoyage19';
 ?>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="/assets/images/logo1.png" alt="Extrême Nettoyage 19">
-        <p>Nettoyage classique et nettoyage extrême pour particuliers et professionnels à Terrasson-Lavilledieu et ses environs. Intervention rapide, discrète et sans compromis sur la qualité.</p>
+        <p>Nettoyage classique et extrême, discrétion et qualité garanties à Terrasson-Lavilledieu et environs.</p>
       </div>
       <div>
         <h4>Navigation</h4>
@@ -38,6 +39,15 @@ $hours = $settings['opening_hours'] ?? 'Lun - Sam : 8h00 - 19h00';
           <li><a href="mailto:<?= htmlspecialchars($email) ?>"><?= htmlspecialchars($email) ?></a></li>
           <li><?= htmlspecialchars($hours) ?></li>
         </ul>
+        <?php if (!empty($instagram)): ?>
+        <a class="footer-social" href="<?= htmlspecialchars($instagram) ?>" target="_blank" rel="noopener" aria-label="Suivez-nous sur Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <?php endif; ?>
       </div>
     </div>
     <div class="footer-zone">

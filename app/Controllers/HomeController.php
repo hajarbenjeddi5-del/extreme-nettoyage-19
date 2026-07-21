@@ -17,7 +17,7 @@ class HomeController extends Controller
 
         $this->render('home/index', [
             'pageTitle'   => 'Extrême Nettoyage 19 — Propreté Extrême, Résultat Maximum',
-            'metaDesc'    => 'Entreprise de nettoyage professionnel à Agadir : nettoyage classique et nettoyage extrême (Diogène, insalubrité, sinistres). Devis gratuit sous 24h.',
+            'metaDesc'    => 'Entreprise de nettoyage professionnel à Terrasson-Lavilledieu : nettoyage classique et nettoyage extrême (Diogène, insalubrité, sinistres). Devis gratuit sous 24h.',
             'services'    => $serviceModel->featured(8),
             'testimonials'=> $testimonialModel->activeOnes(6),
             'settings'    => $settingModel->allAsMap(),

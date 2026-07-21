@@ -15,7 +15,7 @@ class AboutController extends Controller
 
         $this->render('about/index', [
             'pageTitle'  => 'À propos — Extrême Nettoyage 19',
-            'metaDesc'   => 'Découvrez Extrême Nettoyage 19 : notre histoire, nos valeurs et notre équipe spécialisée en nettoyage classique et nettoyage extrême à Agadir.',
+            'metaDesc'   => 'Découvrez Extrême Nettoyage 19 : notre histoire, nos valeurs et notre équipe spécialisée en nettoyage classique et nettoyage extrême à Terrasson-Lavilledieu.',
             'settings'   => $settingModel->allAsMap(),
             'avgRating'  => $testimonialModel->averageRating(),
         ]);

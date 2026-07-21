@@ -17,7 +17,7 @@ class ServiceController extends Controller
 
         $this->render('services/index', [
             'pageTitle'  => 'Nos Services — Extrême Nettoyage 19',
-            'metaDesc'   => 'Nettoyage classique (maison, bureaux, vitres) et nettoyage extrême (Diogène, insalubrité, sinistres) à Agadir. Devis gratuit sous 24h.',
+            'metaDesc'   => 'Nettoyage classique (maison, bureaux, vitres) et nettoyage extrême (Diogène, insalubrité, sinistres)à Terrasson-Lavilledieu. Devis gratuit sous 24h.',
             'services'   => $serviceModel->allWithCategory(),
             'categories' => $categoryModel->activeOnes(),
             'settings'   => $settingModel->allAsMap(),

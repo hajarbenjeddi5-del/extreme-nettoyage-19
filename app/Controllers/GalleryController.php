@@ -22,7 +22,7 @@ class GalleryController extends Controller
 
         $this->render('gallery/index', [
             'pageTitle'      => 'Galerie Avant / Après — Extrême Nettoyage 19',
-            'metaDesc'       => 'Découvrez nos réalisations en photos : transformations avant/après pour nos interventions de nettoyage classique et extrême à Agadir.',
+            'metaDesc'       => 'Découvrez nos réalisations en photos : transformations avant/après pour nos interventions de nettoyage classique et extrême à Terrasson-Lavilledieu.',
             'items'          => $result['data'],
             'currentPage'    => $result['page'],
             'totalPages'     => $result['total_pages'],

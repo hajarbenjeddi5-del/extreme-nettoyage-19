@@ -19,7 +19,7 @@ class QuoteController extends Controller
 
         $this->render('quote/index', [
             'pageTitle' => 'Demander un Devis Gratuit — Extrême Nettoyage 19',
-            'metaDesc'  => 'Demandez votre devis gratuit et sans engagement pour un nettoyage classique ou extrême à Agadir. Réponse sous 24h.',
+            'metaDesc'  => 'Demandez votre devis gratuit et sans engagement pour un nettoyage classique ou extrême à Terrasson-Lavilledieu. Réponse sous 24h.',
             'services'  => $serviceModel->allWithCategory(),
             'settings'  => $settingModel->allAsMap(),
             'csrfToken' => $this->csrfToken(),

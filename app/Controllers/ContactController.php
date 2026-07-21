@@ -17,7 +17,7 @@ class ContactController extends Controller
 
         $this->render('contact/index', [
             'pageTitle' => 'Contact — Extrême Nettoyage 19',
-            'metaDesc'  => 'Contactez Extrême Nettoyage 19 à Agadir : téléphone, WhatsApp, email ou formulaire en ligne. Nous répondons rapidement à toutes vos demandes.',
+            'metaDesc'  => 'Contactez Extrême Nettoyage 19 à Terrasson-Lavilledieu. : téléphone, WhatsApp, email ou formulaire en ligne. Nous répondons rapidement à toutes vos demandes.',
             'settings'  => $settingModel->allAsMap(),
             'csrfToken' => $this->csrfToken(),
             'errors'    => $errorsJson ? json_decode($errorsJson, true) : [],

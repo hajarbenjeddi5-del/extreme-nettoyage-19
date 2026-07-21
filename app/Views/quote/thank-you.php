@@ -3,8 +3,8 @@
 /** @var string|null $reference */
 $extraCss = ['/assets/css/pages.css'];
 $extraJs = [];
-$phone = $settings['phone'] ?? '+212 6 00 00 00 00';
-$whatsapp = $settings['whatsapp'] ?? '212600000000';
+$whatsapp = $settings['whatsapp'] ?? '33768961546';
+$phone    = $settings['phone']    ?? '+33 7 68 96 15 46';
 
 $heroTitle = 'Demande envoyée avec succès';
 $heroSubtitle = null;
